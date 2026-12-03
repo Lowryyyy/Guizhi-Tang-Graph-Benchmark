@@ -1,6 +1,6 @@
 """Change the default GitHub repository URL in the submission DOCX files and project docs.
 
-Default repository name: Guizhi-Tang-Heterogeneous-Graph-Learning
+Default repository name: Guizhi-Tang-Graph-Benchmark
 If you create the GitHub project under a different name, run:
 
     cd D:\\harness\\guizhi_revision\\SUBMISSION_PACKAGE_FINAL_2026-10-23
@@ -10,9 +10,9 @@ The script updates:
     01_Manuscript\\Revised_Manuscript_Clean.docx
     01_Manuscript\\Revised_Manuscript_Marked.docx
     02_Response\\Response_to_Reviewers.docx
-    GitHub_Project_Guizhi-Tang-Heterogeneous-Graph-Learning\\README.md
-    GitHub_Project_Guizhi-Tang-Heterogeneous-Graph-Learning\\CITATION.cff
-    GitHub_Project_Guizhi-Tang-Heterogeneous-Graph-Learning\\zenodo_metadata.json
+    GitHub_Project_Guizhi-Tang-Graph-Benchmark\\README.md
+    GitHub_Project_Guizhi-Tang-Graph-Benchmark\\CITATION.cff
+    GitHub_Project_Guizhi-Tang-Graph-Benchmark\\zenodo_metadata.json
 and creates *.bak backups.
 """
 from __future__ import annotations
@@ -23,7 +23,7 @@ import sys
 
 import docx
 
-OLD_URL = "https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning"
+OLD_URL = "https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark"
 
 
 def replace_docx(path, new_url):
@@ -73,7 +73,7 @@ def main():
         print("ERROR: URL must start with https://github.com/")
         return 1
     root = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.abspath(__file__))
-    project = os.path.join(root, "GitHub_Project_Guizhi-Tang-Heterogeneous-Graph-Learning")
+    project = os.path.join(root, "GitHub_Project_Guizhi-Tang-Graph-Benchmark")
     total = 0
     for rel in ["01_Manuscript/Revised_Manuscript_Clean.docx",
                 "01_Manuscript/Revised_Manuscript_Marked.docx",

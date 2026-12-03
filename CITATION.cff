@@ -10,8 +10,8 @@ year: 2026
 version: "2.0"
 doi: ""
 license: MIT
-repository-code: "https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning"
-url: "https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning"
+repository-code: "https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark"
+url: "https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark"
 type: software
 keywords:
   - Guizhi Tang

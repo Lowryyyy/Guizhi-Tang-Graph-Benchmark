@@ -1,16 +1,41 @@
-﻿{
+{
   "title": "Heterogeneous graph learning prioritises candidate multi-target mechanisms of Guizhi Tang (revision v2.0)",
   "upload_type": "software",
-  "description": "Revision release accompanying the Scientific Reports manuscript 'Heterogeneous graph learning prioritises candidate multi-target mechanisms of Guizhi Tang'. Contains the curated heterogeneous knowledge graph (189 nodes, 1,322 structural edges, 154 compound-disease labels), the graph builder, four link-prediction models (MLP, GCN, R-GCN, HetGNN), leakage-free evaluation and controls (degree-only and shared-target baselines, label permutation, edge ablations, cold-start), real KEGG/Enrichr enrichment with annotation-density controls, the AutoDock Vina docking pipeline with decoy comparisons, all result tables and publication figures.",
+  "publication_date": "2026-10-23",
+  "description": "Revision release accompanying the Scientific Reports manuscript 'Heterogeneous graph learning prioritises candidate multi-target mechanisms of Guizhi Tang' (manuscript ID aed4d08b-e589-4dda-9fa3-3cefc6abc0c1). The archive contains the curated heterogeneous knowledge graph (189 nodes: 5 herbs, 77 compounds, 47 protein targets, 31 diseases and 29 approved drugs; 1,322 structural edges plus 154 compound-disease labels), the graph builder, four link-prediction models (MLP, homogeneous GCN, R-GCN and HetGNN), leakage-free evaluation and controls (degree-only and shared-target baselines, label permutation, edge ablations, cold-start), real KEGG REST and Enrichr enrichment with annotation-density controls, the AutoDock Vina 1.2.7 docking pipeline with decoy comparisons, bootstrap confidence intervals, degree-weighted negative-sampling sensitivity, ligand-property/ligand-efficiency analysis, all result tables and the eight publication figures. The code is released under the MIT License. Third-party data retain their original licences: STRING and UniProt data are used under CC BY 4.0; ChEMBL-derived tables are used under their Creative Commons Attribution-ShareAlike terms; TCMSP, DrugBank, DisGeNET and OMIM records are used only in derived/processed form; KEGG mappings, PDB structures and PubChem ligands are downloaded at run time from the providers' APIs and are not redistributed here. A detailed source-by-source statement is provided in docs/DATA_LICENCES.md inside the archive. The study uses only public, de-identified aggregate data; no human participants or animals were involved and no ethics approval was required.",
   "creators": [
-    {"name": "Du, Yazhou", "affiliation": "Xinjiang Second Medical College"},
-    {"name": "Luan, Feng", "affiliation": "Xinjiang Second Medical College"}
+    {
+      "name": "Du, Yazhou",
+      "affiliation": "Xinjiang Second Medical College"
+    },
+    {
+      "name": "Luan, Feng",
+      "affiliation": "Xinjiang Second Medical College"
+    }
   ],
-  "publication_date": "2026-10-20",
   "license": "MIT",
-  "keywords": ["Guizhi Tang", "heterogeneous graph neural network", "network pharmacology", "knowledge graph", "pathway enrichment", "molecular docking", "traditional Chinese medicine"],
+  "access_right": "open",
+  "keywords": [
+    "Guizhi Tang",
+    "heterogeneous graph neural network",
+    "network pharmacology",
+    "knowledge graph",
+    "link prediction",
+    "pathway enrichment",
+    "molecular docking",
+    "traditional Chinese medicine",
+    "reproducibility",
+    "cold-start evaluation"
+  ],
+  "version": "2.0",
+  "language": "eng",
+  "notes": "This Zenodo record accompanies the revised Scientific Reports manuscript. The GitHub repository is the working version; this archive is the version-pinned record. Third-party raw data that cannot be redistributed are downloaded by the deposited scripts at run time.",
   "related_identifiers": [
-    {"identifier": "https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning", "relation": "isSupplementTo", "scheme": "url"}
-  ]
+    {
+      "identifier": "https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "communities": []
 }
-

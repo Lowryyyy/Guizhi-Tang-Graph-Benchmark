@@ -1,0 +1,23 @@
+Snapp 系统 Declarations 字段粘贴文本（与稿件逐字一致）
+=====================================================
+
+[Data availability]
+The curated knowledge graph (node lists, node features, all typed edges and the 154 compound-disease labels), the train/validation/test splits, negative-sample sets, per-seed model outputs, the complete KEGG and GO enrichment tables, the docking input files (receptor and ligand PDBQT) and all docking scores, together with every script needed to regenerate the figures and tables, are available at https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark. A DOI-archived copy is available at https://zenodo.org/records/23572389 (DOI: 10.5281/zenodo.23572389). The same versioned release (tag v2.1-revision) is archived at that DOI so that the analysis can be reproduced independently of GitHub. Third-party database records are not redistributed where their licence prohibits it; the deposited download scripts and accession lists reproduce the inputs exactly from TCMSP, STRING, ChEMBL, DrugBank, DisGeNET, OMIM, KEGG, Enrichr, UniProt, PubChem and the RCSB PDB. No individually identifiable human data were used.
+
+[Code availability]
+All code used in this study is available at https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark (revision tag v2.1-revision). The repository contains the graph builder, the four link-prediction models, the evaluation and control scripts, the enrichment scripts, the AutoDock Vina pipeline and the figure-generation scripts, with a pinned environment file (Python 3.14, PyTorch 2.14.1, PyTorch Geometric 2.8.1, scikit-learn, SciPy, RDKit, Open Babel and AutoDock Vina 1.2.7). The archived release is available at https://zenodo.org/records/23572389 (DOI: 10.5281/zenodo.23572389) (Zenodo); the GitHub tag v2.1-revision is the exact version used for all results reported here.
+
+[Ethics]
+This study used only publicly available, de-identified data from the databases listed in the Methods. No human participants, human material or animals were involved, and no new data were generated from human subjects. In accordance with the journal's policy and the Declaration of Helsinki, ethics approval and informed consent were therefore not required. Database terms of use were respected; DrugBank, DisGeNET and OMIM content is used only in processed summary form where their licences require it.
+
+[Competing interests]
+The authors declare no competing financial or non-financial interests.
+
+[Funding]
+This work was supported by the Karamay Science and Technology Plan, Karamay Innovative Environment Construction Plan (Innovative Talents) project “Research on Traditional Chinese Medicine Knowledge Graph Based on Deep Learning” (Grant No. 2024hjcxrc0034) and by the Chongqing Science and Health Joint Traditional Chinese Medicine Research Project “Yu Shi Wei” Traditional Chinese Medicine Data Construction (Grant No. 2026ZYDB003).
+
+[Use of AI-assisted technologies]
+During the preparation of this work the authors used QoderWork (Qoder AI) to assist with code development, data-processing scripts, figure preparation and language editing. All AI-assisted outputs were checked, executed and verified by the authors; the statistical analyses reported here were re-run independently from the deposited code. The authors take full responsibility for the content of the article. No AI tool is listed as an author, and no AI tool was used to generate scientific conclusions, interpret results or make claims that are not directly supported by the reported analyses. This disclosure follows the Springer Nature policy on generative AI and AI-assisted technologies.
+
+注：编辑器内 House comment 要求把 Data availability statement 填到投稿系统的
+Declarations 栏；请粘贴 [Data availability] 与 [Code availability] 两段（其余声明也建议一并粘贴）。

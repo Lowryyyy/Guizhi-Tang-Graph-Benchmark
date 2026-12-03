@@ -5,7 +5,7 @@ Code and data for the revised manuscript:
 > **Heterogeneous graph learning prioritises candidate multi-target mechanisms of Guizhi Tang**
 > Scientific Reports, manuscript ID `aed4d08b-e589-4dda-9fa3-3cefc6abc0c1`
 
-Repository URL: https://github.com/Lowryyyy/Guizhi-Tang-Heterogeneous-Graph-Learning
+Repository URL: https://github.com/Lowryyyy/Guizhi-Tang-Graph-Benchmark
 
 This release supersedes the code deposited with the original submission. Compared with the original
 pipeline it (i) removes compound-disease label edges from message passing, (ii) replaces synthetic
@@ -55,9 +55,8 @@ python src/figures.py            # regenerate Fig1-Fig8
 ## Data and code availability
 
 - The exact release used for every number in the manuscript is this repository at tag
-  **`v2.0-revision`**.
-- An archival copy with a DOI is prepared on Zenodo; the DOI is cited in the Code Availability
-  section of the manuscript.
+  **`v2.1-revision`**.
+- The archival copy is published on Zenodo: https://doi.org/10.5281/zenodo.23572389.
 - Third-party raw data are not redistributed when their licences do not permit it. KEGG mappings are
   downloaded by `src/enrichment.py`; PDB structures and PubChem ligands are downloaded by
   `src/docking.py`. See `docs/DATA_LICENCES.md`.
@@ -66,10 +65,18 @@ python src/figures.py            # regenerate Fig1-Fig8
 
 ## Citation
 
-If you use this code or data, please cite the manuscript and this repository (tag `v2.0-revision`).
+If you use this code or data, please cite the manuscript and this repository (tag `v2.1-revision`).
 See `CITATION.cff` for machine-readable metadata.
 
 ## Contact
 
 Feng Luan, Xinjiang Second Medical College, Karamay 834000, Xinjiang, China.
-E-mail: 783934728@qq.com
+E-mail: 18699001034@163.com
+
+## External transfer benchmark (Hetionet v1.0)
+
+`src/hetionet_benchmark.py` repeats the full evaluation protocol on Hetionet v1.0
+(https://het.io, CC0): 1,389 compounds, 967 genes, 134 diseases, 749
+Compound-treats-Disease labels. Results are in `results/hetionet_benchmark.json` and
+reported in the manuscript (Results; Supplementary Table S9). Run with
+`python src/hetionet_benchmark.py` (the raw Hetionet file is downloaded automatically).
