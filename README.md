@@ -56,7 +56,7 @@ python src/figures.py            # regenerate Fig1-Fig8
 
 - The exact release used for every number in the manuscript is this repository at tag
   **`v2.1-revision`**.
-- The archival copy is published on Zenodo: https://doi.org/10.5281/zenodo.23572389.
+- The archival copy is published on Zenodo: [https://doi.org/10.5281/zenodo.23572389](https://doi.org/10.5281/zenodo.24769385).
 - Third-party raw data are not redistributed when their licences do not permit it. KEGG mappings are
   downloaded by `src/enrichment.py`; PDB structures and PubChem ligands are downloaded by
   `src/docking.py`. See `docs/DATA_LICENCES.md`.
